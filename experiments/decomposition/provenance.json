@@ -1,0 +1,83 @@
+{
+ "experiment": "decomposition",
+ "written": "2026-12-06T19:16:12Z",
+ "question": "AITHYRA-style component attribution of scLDM/kNN/transfer/operator predictions and the HepG2 calibration-size curve for interaction (gamma) recovery",
+ "git": {
+  "repo": "/home/david/PycharmProjects/perturbation-direction-eval",
+  "commit": "da2b73d7ad5329f60ec3dfc92a561d270ffbdb40",
+  "note": "reuses ../zo1_operator outputs (same working tree)"
+ },
+ "environment": {
+  "python": "3.11.15",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "scipy": "1.17.1",
+  "scikit-learn": "1.9.0",
+  "pyarrow": "25.0.1",
+  "matplotlib": "3.11.1"
+ },
+ "code_sha256": {
+  "attribution.py": "0cc6d0badab046f4e9247c7118272c43fd8e88257ec8607d9ff5e7da6e8f79de",
+  "calibration.py": "cf5bfc2c0eec5fe279dcadd9fc7004f9f469133f4e28970f87b8109b2ccd23c9",
+  "record_provenance.py": "c192d07d077e0e75db658b6e8ce1f405259b53d3933285b04133387b3fb7e4a2",
+  "tensor.py": "33c7b332143b06a6537a1c5f924c79d3c6de725036c575b21559adcf3b25824f",
+  "test_tensor.py": "f563e9018a55df83f65a110c25bd7682ae0849048920108ea3a116b2d67c5614"
+ },
+ "inputs": {
+  "fetch_manifest": "c4fca7e1b6f4ab7e0517dc391815537e175cb1a6d4c53dade502887943115088",
+  "tensor_sanity": {
+   "filtered": "2e57223ce7145328fb3e0e032e0f80c5ee3a5786a7f8b8cd75eb511eeb1c0791",
+   "all": "4fd2fc409209214c7d8b50e4105e673ee90cf140295258dbb81d0e8433942047"
+  },
+  "zo1_inputs_manifests": {
+   "inputs_all.manifest.json": "cbdf7fe58d27e64c5e7d1e0e970293847540cbf7e56699a8649cdd1037097f02",
+   "inputs_filtered.manifest.json": "0b97075c3658a46819501a5198596fd8801a60038398fba660c07af66038dd2e"
+  },
+  "reference_aithyra": "ec48ca4ec3eb70523711e4d324ac626ecb6b136fa20067b2a36f0a5337ebd4d7"
+ },
+ "gates": {
+  "calibration_gates_filtered.json": {
+   "knn_vs_frozen_max_abs_diff": 8.881784197001252e-16,
+   "op_a2_vs_task1_max_abs_diff": 1.4432899320127035e-15,
+   "op_a3_vs_task1_max_abs_diff": 3.219646771412954e-14,
+   "pass": true
+  },
+  "zo1_operator_gate3": {
+   "tables_compared": 9,
+   "max_abs_diff": 7.216449660063518e-15,
+   "pass": true,
+   "per_table_max_abs_diff": {
+    "full/knn": 0.0,
+    "full/transfer": 0.0,
+    "full/generic": 0.0,
+    "specific/knn": 7.216449660063518e-15,
+    "specific/transfer": 1.609823385706477e-15,
+    "unchanged/knn": 0.0,
+    "unchanged/transfer": 0.0,
+    "unchanged/generic": 0.0,
+    "full/noise_ceiling": 0.0
+   }
+  }
+ },
+ "outputs_sha256": {
+  "tables/attribution_main_all.csv": "bbafda4e538c6721af29241b3a23b00178df6919cb4199060452ed37b807b794",
+  "tables/attribution_main_filtered.csv": "2b306584366b58e9227e5c9c50e2048a11ed9b782d3f491bae36403fae7fe64f",
+  "tables/attribution_paired_all.csv": "c1b1ce1afc145a740dcf7f9caaa2e1ee8c732cca347d6f30cfeb1bb2e2debc07",
+  "tables/attribution_paired_filtered.csv": "5711a38cfeede64bae872ff0e0b85ea84a9416854930d26f069f2053ce0689ae",
+  "tables/attribution_per_pert_all.csv": "85edf5a91341e414300ee32ea5feada9913c7352117a099cd4db8f70491e8618",
+  "tables/attribution_per_pert_filtered.csv": "aa2cc5bdcd2fb68e791f0c2df36cc317e816d0dee706a684bd2c94f1e6e20754",
+  "tables/calibration_curve_filtered.csv": "8a14f2c16b31b430d4652ec71c4d9c2e70ca474eb9aaeb2c8758777553f2cf1a",
+  "tables/calibration_saturation_filtered.csv": "f7c8d6ff4f82c4f7aa828b8f41f1608def386f42d92cd9eb31833616d86a611f",
+  "tables/calibration_summary_filtered.csv": "b57806397e5fa86edfa19a3e39ebe50e0cf547ea5fd5df8a98acdf04370b1d65",
+  "tables/gamma_alignment_by_deg_bin_medians_all.csv": "f4f3f7e817e1a52ab57698f9ea38f80e42acaa4df3312d5bd78a435c57948450",
+  "tables/gamma_alignment_by_deg_bin_medians_filtered.csv": "aaa53dae52ef244eed443c25bfdbce929ada178b75aa700d3445b1bc962d026c",
+  "tables/gamma_alignment_by_deg_bin_points_all.csv": "3c53c8dae48ed46d23b31d619ef4746abd2e645a1181f120106eb34d6e356744",
+  "tables/gamma_alignment_by_deg_bin_points_filtered.csv": "71610a85f2f63d4792508219ec6e4d580a69c1fefa9bc0d134eae0419822df44",
+  "figures/calibration_curve_filtered.png": "5f93c9e4f9f3fee25b8707f5b31db643662b77271358540baeca07e4df2eed50",
+  "figures/gamma_alignment_by_deg_bin_all.png": "34d2cbb5b19285c8b70b9725743f78ac8d790fcfd0b72fe9739a049a92a9ff8a",
+  "figures/gamma_alignment_by_deg_bin_filtered.png": "d4fa335e8be4630c7c0d21f7889859be20a13a4c9593e7921d5f54fac300b322",
+  "tensor_all_sanity.json": "4fd2fc409209214c7d8b50e4105e673ee90cf140295258dbb81d0e8433942047",
+  "tensor_filtered_sanity.json": "2e57223ce7145328fb3e0e032e0f80c5ee3a5786a7f8b8cd75eb511eeb1c0791"
+ }
+}

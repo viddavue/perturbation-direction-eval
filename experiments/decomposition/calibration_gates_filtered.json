@@ -1,0 +1,6 @@
+{
+ "knn_vs_frozen_max_abs_diff": 8.881784197001252e-16,
+ "op_a2_vs_task1_max_abs_diff": 1.4432899320127035e-15,
+ "op_a3_vs_task1_max_abs_diff": 3.219646771412954e-14,
+ "pass": true
+}

@@ -1,0 +1,21 @@
+method,metric,value_at_n_all,n_95pct_of_all,note
+knn,full,0.9358917773756454,150.0,
+knn,specific,0.8205399633923124,,
+knn,unchanged,0.8779518353986439,150.0,
+knn,pref_median_312,0.2538665948072603,,
+knn,gmr_median_Q,0.05857954757110663,,near-zero / negative gamma alignment: 95%-of-all not interpretable
+op_a2,full,0.8869358003924868,10.0,
+op_a2,specific,0.6673031090889395,50.0,
+op_a2,unchanged,0.8406169665809768,10.0,
+op_a2,pref_median_312,0.41718711615042137,300.0,
+op_a2,gmr_median_Q,-0.29595725188750377,,near-zero / negative gamma alignment: 95%-of-all not interpretable
+op_a3,full,0.9514327927432656,50.0,
+op_a3,specific,0.8501103450428656,300.0,
+op_a3,unchanged,0.8948918792260829,100.0,
+op_a3,pref_median_312,0.5684844489843035,300.0,
+op_a3,gmr_median_Q,-0.10819932164917465,,near-zero / negative gamma alignment: 95%-of-all not interpretable
+ridge,full,0.9545454545454546,100.0,
+ridge,specific,0.8503787878787878,300.0,
+ridge,unchanged,0.887714701360533,100.0,
+ridge,pref_median_312,0.5572063781644423,150.0,
+ridge,gmr_median_Q,0.04305357329324703,,near-zero / negative gamma alignment: 95%-of-all not interpretable

@@ -1,0 +1,18 @@
+{
+ "n_balanced_perts": 638,
+ "template_norm_T": 3.2220106974231646,
+ "energy_frac_in_T": 0.41559973059532285,
+ "mean_pert_norm_hepg2": 6.596927351814983,
+ "ortho": {
+  "recon_max_abs": 8.881784197001252e-16,
+  "ip_alpha_mu": 4.440892098500626e-16,
+  "ip_beta_mu": -2.7946395197986362e-15,
+  "ip_gamma_mu": -1.3850032232198828e-14,
+  "ip_alpha_beta": 1.3617711376377716e-28,
+  "ip_gamma_alpha": 1.775060843380626e-14,
+  "ip_gamma_beta": -1.3710632629226893e-10,
+  "gamma_line_means_max": 9.744904291380685e-17,
+  "gamma_pert_means_max": 3.3306690738754696e-16,
+  "scale": 4.495831076941261
+ }
+}

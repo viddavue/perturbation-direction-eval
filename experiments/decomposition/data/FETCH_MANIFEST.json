@@ -1,0 +1,196 @@
+{
+ "fetched_at": "2026-12-06T19:01:12Z",
+ "remote_host": "student10.ai-lab.jku.at:5792 (fleischa)",
+ "note": "learned baseline deltas + scLDM w2_ema generation profiles for the decomposition experiment; fetched read-only from replogle_raw_prepared/eval/learned_* and scldm_generation_20261020/.../pred",
+ "entries": [
+  {
+   "file": "delta_mlp_all.parquet",
+   "schema": {
+    "shape": [
+     372,
+     2000
+    ],
+    "index_name": null,
+    "index_head": [
+     "ABCB7",
+     "ABHD11",
+     "ACTR1B"
+    ],
+    "n_cols": 2000,
+    "cols_head": [
+     "HES4",
+     "ISG15",
+     "MIB2"
+    ],
+    "dtypes": [
+     "float32"
+    ],
+    "has_non_targeting_row": false,
+    "bytes": 4859993,
+    "sha256": "b827acb89c92b77ef0df475d5e07f4c55635fcfd2782f5ce490541cb5c18fc71"
+   }
+  },
+  {
+   "file": "delta_mlp_filtered.parquet",
+   "schema": {
+    "shape": [
+     372,
+     2000
+    ],
+    "index_name": null,
+    "index_head": [
+     "ABCB7",
+     "ABHD11",
+     "ACTR1B"
+    ],
+    "n_cols": 2000,
+    "cols_head": [
+     "HES4",
+     "ISG15",
+     "MIB2"
+    ],
+    "dtypes": [
+     "float32"
+    ],
+    "has_non_targeting_row": false,
+    "bytes": 4862982,
+    "sha256": "19629d8bee543bcf643effa7e8c1e35485c12d24e75c76aaf25bc69edd088824"
+   }
+  },
+  {
+   "file": "delta_prior_all.parquet",
+   "schema": {
+    "shape": [
+     372,
+     2000
+    ],
+    "index_name": null,
+    "index_head": [
+     "ABCB7",
+     "ABHD11",
+     "ACTR1B"
+    ],
+    "n_cols": 2000,
+    "cols_head": [
+     "HES4",
+     "ISG15",
+     "MIB2"
+    ],
+    "dtypes": [
+     "float32"
+    ],
+    "has_non_targeting_row": false,
+    "bytes": 1034973,
+    "sha256": "6e512b2e5b28d51b391fe1ff2482729011862f7c67cd623eda7b645d35dee10c"
+   }
+  },
+  {
+   "file": "delta_prior_filtered.parquet",
+   "schema": {
+    "shape": [
+     372,
+     2000
+    ],
+    "index_name": null,
+    "index_head": [
+     "ABCB7",
+     "ABHD11",
+     "ACTR1B"
+    ],
+    "n_cols": 2000,
+    "cols_head": [
+     "HES4",
+     "ISG15",
+     "MIB2"
+    ],
+    "dtypes": [
+     "float32"
+    ],
+    "has_non_targeting_row": false,
+    "bytes": 1034973,
+    "sha256": "d28cb69f42d01aa3cabbb4d9e726cec41d144eccaf6f58e29821696ae0dec544"
+   }
+  },
+  {
+   "file": "sclDM_pred_seed0.parquet",
+   "schema": {
+    "shape": [
+     313,
+     2000
+    ],
+    "index_name": "id",
+    "index_head": [
+     "non-targeting",
+     "ABCB7",
+     "ABHD11"
+    ],
+    "n_cols": 2000,
+    "cols_head": [
+     "HES4",
+     "ISG15",
+     "MIB2"
+    ],
+    "dtypes": [
+     "float64"
+    ],
+    "has_non_targeting_row": true,
+    "bytes": 5579482,
+    "sha256": "895b4c581bd1e4be1dda6d2b7eb946167394e509b89c1eb9e55f4004947f7749"
+   }
+  },
+  {
+   "file": "sclDM_pred_seed1.parquet",
+   "schema": {
+    "shape": [
+     313,
+     2000
+    ],
+    "index_name": "id",
+    "index_head": [
+     "non-targeting",
+     "ABCB7",
+     "ABHD11"
+    ],
+    "n_cols": 2000,
+    "cols_head": [
+     "HES4",
+     "ISG15",
+     "MIB2"
+    ],
+    "dtypes": [
+     "float64"
+    ],
+    "has_non_targeting_row": true,
+    "bytes": 5582686,
+    "sha256": "a658c430562ea7b849d7a43ad36118819f0fbf8d0f074faaba1df01457359c90"
+   }
+  },
+  {
+   "file": "sclDM_pred_seed2.parquet",
+   "schema": {
+    "shape": [
+     313,
+     2000
+    ],
+    "index_name": "id",
+    "index_head": [
+     "non-targeting",
+     "ABCB7",
+     "ABHD11"
+    ],
+    "n_cols": 2000,
+    "cols_head": [
+     "HES4",
+     "ISG15",
+     "MIB2"
+    ],
+    "dtypes": [
+     "float64"
+    ],
+    "has_non_targeting_row": true,
+    "bytes": 5581837,
+    "sha256": "41ca663e3d3439e8833b045e7148a1af7781c58b9237193a9c9886875c9fde7d"
+   }
+  }
+ ]
+}
