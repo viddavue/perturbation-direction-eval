@@ -1,0 +1,55 @@
+{
+ "version": "all",
+ "counts": {
+  "hepg2_train_perts_in_cache": 1479,
+  "leaked_held_out_perts_excluded": [],
+  "fit_candidates": 1479,
+  "fit_set_with_donor_support": 1478,
+  "fit_candidates_without_donor_support": [
+   "CMTR2"
+  ],
+  "val_perts": 60,
+  "val_perts_without_donor": 0,
+  "val_perts_without_donor_list": [],
+  "test_perts": 312,
+  "test_perts_without_donor": 0,
+  "test_perts_without_donor_list": [],
+  "donors_per_test_pert_mean": 2.801282051282051,
+  "donors_per_fit_pert_mean": 2.7543978349120435
+ },
+ "gates": {
+  "transfer_identity": {
+   "rows_compared": 624000,
+   "max_abs_diff": 4.440892098500626e-16,
+   "saved_all_nan_rows": 0,
+   "test_perts_missing_from_transfer_file": [],
+   "pass": true
+  },
+  "knn_fit_count": {
+   "knn_n_train": 1478,
+   "my_fit_set": 1478,
+   "pass": true
+  }
+ },
+ "inputs_sha256": {
+  "experiments/zo1_operator/data/baselines_all/effects_k562.parquet": "23cc64afa249bd518e8b4d4430dc6f65f0c53702070778ae6ff06e919a8b8321",
+  "experiments/zo1_operator/data/baselines_all/effects_rpe1.parquet": "574c92c4b53a62c07940260dde68234813ffa0cf714a19a4660d927661ce2ea8",
+  "experiments/zo1_operator/data/baselines_all/effects_jurkat.parquet": "0951cdc3295e758db930516aa3f8c1329ca28220d13f07bbaae31773016841d7",
+  "experiments/zo1_operator/data/baselines_all/effects_hepg2.parquet": "2ae6966abfd83d9d23c3c67b7745bb2dde73ebc5a84da3f55d8d8878ad8fdc2a",
+  "experiments/zo1_operator/data/baselines_all/delta_transfer.parquet": "e32591cebb44d099d85ebc57055121f713cf7a55fe01b7cf2e04d903766f4639",
+  "experiments/zo1_operator/data/baselines_all/baselines_info.json": "8dd5e8a19788e30145afdc0c574b8fb61d2177a45cfaafa998dc335f2487f554",
+  "experiments/zo1_operator/data/truth_all_test/delta_true.parquet": "87ddccad0e56cae6de1b59cfc625347ee34b59c35c78958392fef86fb626ae25",
+  "experiments/perturbation_direction/data/splits/replogle_val60.json": "f4666630af10c5945528d0b4ded3e94cf6425f6bfbdc025c2d03bce83a3a62bd"
+ },
+ "environment": {
+  "python": "3.11.15",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3"
+ },
+ "git": {
+  "repo": "/home/david/PycharmProjects/perturbation-direction-eval",
+  "commit": "da2b73d7ad5329f60ec3dfc92a561d270ffbdb40",
+  "dirty": true
+ }
+}

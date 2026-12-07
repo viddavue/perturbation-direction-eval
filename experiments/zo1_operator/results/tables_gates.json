@@ -1,0 +1,111 @@
+{
+ "panel_full": {
+  "shared_n": 191,
+  "identical": true
+ },
+ "table_full": {
+  "max_abs_diff_excluding_p_holm": {
+   "n": 0.0,
+   "median": 1.1102230246251565e-16,
+   "ci_low": 1.1102230246251565e-16,
+   "ci_high": 1.1102230246251565e-16,
+   "n_own": 0.0,
+   "median_own": 1.1102230246251565e-16,
+   "ci_low_own": 1.1102230246251565e-16,
+   "ci_high_own": 0.0,
+   "n_paired": 0.0,
+   "diff": 9.280770596475918e-17,
+   "diff_ci_low": 9.71445146547012e-17,
+   "diff_ci_high": 9.519295074422729e-17,
+   "p_raw": 9.627715291671279e-17
+  },
+  "rows_checked": 12
+ },
+ "panel_specific": {
+  "shared_n": 190,
+  "identical": true
+ },
+ "table_specific": {
+  "max_abs_diff_excluding_p_holm": {
+   "n": 0.0,
+   "median": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "n_own": 0.0,
+   "median_own": 5.551115123125783e-17,
+   "ci_low_own": 0.0,
+   "ci_high_own": 0.0,
+   "n_paired": 0.0,
+   "diff": 5.551115123125783e-17,
+   "diff_ci_low": 9.020562075079397e-17,
+   "diff_ci_high": 9.367506770274758e-17,
+   "p_raw": 5.551115123125783e-17
+  },
+  "rows_checked": 12
+ },
+ "panel_unchanged": {
+  "shared_n": 191,
+  "identical": true
+ },
+ "table_unchanged": {
+  "max_abs_diff_excluding_p_holm": {
+   "n": 0.0,
+   "median": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "n_own": 0.0,
+   "median_own": 0.0,
+   "ci_low_own": 0.0,
+   "ci_high_own": 0.0,
+   "n_paired": 0.0,
+   "diff": 8.760353553682876e-17,
+   "diff_ci_low": 8.836247705756861e-17,
+   "diff_ci_high": 8.326672684688674e-17,
+   "p_raw": 9.71445146547012e-17
+  },
+  "rows_checked": 12
+ },
+ "counts": {
+  "merged_rows": 29952,
+  "methods_per_version": {
+   "filtered": [
+    "generic",
+    "knn",
+    "mlp",
+    "noise_ceiling_(split-half)",
+    "prior",
+    "scLDM_s0",
+    "scLDM_s0_(shuffled)",
+    "scLDM_s1",
+    "scLDM_s1_(shuffled)",
+    "scLDM_s2",
+    "scLDM_s2_(shuffled)",
+    "transfer",
+    "zo1_A1",
+    "zo1_A2_default",
+    "zo1_A2_selected",
+    "zo1_A3_default",
+    "zo1_A3_selected"
+   ],
+   "all": [
+    "generic",
+    "knn",
+    "mlp",
+    "noise_ceiling_(split-half)",
+    "prior",
+    "scLDM_s0",
+    "scLDM_s0_(shuffled)",
+    "scLDM_s1",
+    "scLDM_s1_(shuffled)",
+    "scLDM_s2",
+    "scLDM_s2_(shuffled)",
+    "transfer",
+    "zo1_A1",
+    "zo1_A2_default",
+    "zo1_A2_selected",
+    "zo1_A3_default",
+    "zo1_A3_selected"
+   ]
+  }
+ }
+}

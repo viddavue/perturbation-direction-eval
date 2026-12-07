@@ -48,3 +48,21 @@ outputs/
 checkpoints/
 csv_logger/
 wandb_logger/
+
+# Large, regenerable experiment artefacts (experiments/zo1_operator, experiments/decomposition).
+# Code, docs, tables, figures, selection records, manifests and provenance ARE committed; the
+# fetched data matrices / prediction sets / eval runs below are rebuilt with
+# experiments/zo1_operator/fetch_data.sh (+ build_inputs.py / fit_predict.py / score_all.py).
+experiments/zo1_operator/data/*
+!experiments/zo1_operator/data/inputs_*.manifest.json
+experiments/zo1_operator/predictions/
+experiments/zo1_operator/evalsel_*/
+experiments/zo1_operator/eval_zo1_*/
+experiments/zo1_operator/eval_gate_*/
+experiments/zo1_operator/logs/
+experiments/zo1_operator/*.log
+experiments/decomposition/data/*.parquet
+experiments/decomposition/tensor_*.npz
+experiments/decomposition/calibration_preds/
+experiments/decomposition/eval_calib_*/
+experiments/decomposition/*.log
